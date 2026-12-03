@@ -8,6 +8,10 @@ import { DatabaseModule } from './database/database.module.js';
 import { ConfigModule } from './config/config.module.js';
 import { CategoriaModule } from './modules/categoria/categoria.module';
 import { PersonaModule } from './modules/persona/persona.module';
+import { ProductoModule } from './modules/producto/producto.module';
+import { RoleModule } from './modules/role/role.module';
+import { ClienteModule } from './modules/cliente/cliente.module';
+import { PedidoModule } from './modules/pedido/pedido.module';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -25,6 +29,10 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     UsersModule,
     DatabaseModule,
     ConfigModule,
+    ProductoModule,
+    RoleModule,
+    ClienteModule,
+    PedidoModule,
   ],
   controllers: [AppController],
   providers: [AppService],
