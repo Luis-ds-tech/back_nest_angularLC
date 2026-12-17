@@ -7,6 +7,10 @@ async function bootstrap() {
   const app = await NestFactory.create(AppModule, {
     instrument: ObserveInstrument,
   });
+
+      //habilitamos CORS
+    app.enableCors(),
+
       //class validator
     app.useGlobalPipes(new ValidationPipe());
 
